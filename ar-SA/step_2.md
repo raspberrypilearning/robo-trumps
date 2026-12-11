@@ -2,7 +2,7 @@
 
 عادةً، يكون من الأفضل قراءة المعلومات من ملف. ثم يمكنك تغيير البيانات الموجودة في الملف من دون الحاجة إلى تغيير التعليمات البرمجية.
 
-+ افتح مشروع trinket هذا: <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + يتوفر مع مشروع البدء ملف `cards.txt` يحتوي على بيانات عن الروبوتات.
     
