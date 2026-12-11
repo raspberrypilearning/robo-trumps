@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Испытание: Играйте в Robot-Trumps с другом'
+    completion:
+      - external
