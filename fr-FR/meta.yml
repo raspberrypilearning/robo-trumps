@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Défi : Joue à Robot-Atout avec un ami'
+    completion:
+      - external
