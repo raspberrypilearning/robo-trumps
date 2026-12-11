@@ -1,8 +1,8 @@
 ## 从文件读取机器人数据
 
-从文件读取信息通常很有用。 然后你可以修改文件中的数据，而不必修改代码。
+从文件读取信息通常很有用。然后你可以修改文件中的数据，而不必修改代码。
 
-+ 打开此trinket代码：<a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>。
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + 您的入门项目包括一个`cards.txt`文件，此文件包含有关机器人的数据。
     
@@ -10,7 +10,7 @@
     
     ![截图](images/robotrumps-cards.png)
     
-    每一行都包含有关机器人的数据。 数据项用逗号隔开。
+    每一行都包含有关机器人的数据。数据项用逗号隔开。
     
     每行都包括如下信息：
     
@@ -36,7 +36,7 @@
     
     ![截图](images/robotrumps-lines.png)
     
-    仔细观察输出。 表中有三项，每一项对应文件中的一行。
+    仔细观察输出。表中有三项，每一项对应文件中的一行。
 
 + 现在您可以一次循环读取所有的行
     
@@ -46,7 +46,7 @@
     
     ![截图](images/robotrumps-variables.png)
 
-+ 您希望稍后读取这些数据来查找特定的机器人的值。 让我们使用机器人的名字作为字典的键。
++ 您希望稍后读取这些数据来查找特定的机器人的值。让我们使用机器人的名字作为字典的键。
     
     添加一个名为`robots`的字典：
     
