@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'التحدي: العب لعبة أوراق الروبوتات الرابحة مع أحد الأصدقاء'
+    completion:
+      - external
