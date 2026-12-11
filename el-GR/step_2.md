@@ -2,7 +2,7 @@
 
 Είναι συχνά χρήσιμο να μπορείς να διαβάσεις πληροφορίες από ένα αρχείο. Στη συνέχεια, μπορείς να αλλάζεις τα δεδομένα στο αρχείο χωρίς να χρειάζεται να αλλάζεις τον κώδικά σου.
 
-+ Άνοιξε αυτό το trinket: <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + Το αρχικό έργο περιλαμβάνει ένα αρχείο `cards.txt` που περιέχει δεδομένα σχετικά με τα ρομπότ.
     
