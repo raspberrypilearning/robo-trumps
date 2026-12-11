@@ -2,7 +2,7 @@
 
 Często przydaje się możliwość odczytu informacji z pliku. Następnie możesz zmienić dane w pliku bez konieczności zmiany kodu.
 
-+ Otwórz ten trinket: <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + Twój projekt początkowy zawiera plik `cards.txt` zawierający dane o robotach.
     
