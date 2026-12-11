@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'आव्हान: मित्रासह रोबोट ट्रम्प खेळा'
+    completion:
+      - external
