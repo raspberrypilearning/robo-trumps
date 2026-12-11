@@ -56,7 +56,7 @@
     
     ![截图](images/robotrumps-stats-2.png)
 
-+ 噢，我的天！ 每一个数据都重叠了。 您将需要添加代码来移动乌龟：
++ 噢，我的天！每一个数据都重叠了。您将需要添加代码来移动乌龟：
     
     ![截图](images/robotrumps-stats-3.png)
 
