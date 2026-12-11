@@ -2,7 +2,7 @@
 
 फाईलमधून माहिती वाचने कार्य कण्यास सक्षम होण्यासाठी बर्‍याचदा उपयुक्त आहे. त्यानंतर तुम्ही तुमचा कोड न बदलता फाइलमधील डेटा बदलू शकता.
 
-+ हे ट्रिंकेट उघडा: <a href="http://jumpto.cc/trumps-go" target="_blank"> jumpto.cc/trumps-go </a> .
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + तुमच्या प्रारंभिक प्रकल्पामध्ये `cards.txt` फाईलमध्ये रोबोट्सबद्दल डेटा समाविष्ट आहे.
     
