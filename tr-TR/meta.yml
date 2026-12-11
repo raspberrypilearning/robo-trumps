@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Meydan Okuma: Bir arkadaşınla robot kozlar oyna'
+    completion:
+      - external
