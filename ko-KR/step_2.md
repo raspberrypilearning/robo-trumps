@@ -2,7 +2,7 @@
 
 파일에서 정보를 읽는 것이 유용한 경우가 많습니다. 파일에서 정보를 읽으면 코드를 수정하지 않아도 정보를 변경할 수 있습니다.
 
-+ 다음 Trinket 파일을 열어주세요. <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + 시작하는 프로젝트에는 로봇에 대한 데이터를 담고 있는 `cards.txt` 파일이 포함되어 있습니다.
     
