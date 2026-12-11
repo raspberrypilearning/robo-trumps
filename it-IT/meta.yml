@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Sfida: Gioca a Carte Robotiche con un amico'
+    completion:
+      - external
