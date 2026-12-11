@@ -2,7 +2,7 @@
 
 Često je korisno moći učitati podatke iz datoteke. Na taj način ne trebaš mijenjati svoj kôd, već možeš izmijeniti podatke unutar datoteke.
 
-+ Otvori ovaj trinket: <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + U tvom početnom projektu nalazi se datoteka `cards.txt` koja sadrži podatke o robotima.
     
