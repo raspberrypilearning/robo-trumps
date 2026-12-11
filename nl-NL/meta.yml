@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Uitdaging: speel Robo-Troef met een vriend'
+    completion:
+      - external
