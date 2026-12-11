@@ -2,7 +2,7 @@
 
 Geralmente é útil poder ler informações de um arquivo. Você pode alterar os dados no arquivo sem precisar alterar seu código.
 
-+ Abra este trinket: <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + Seu projeto inicial inclui um arquivo `cards.txt` que contém dados sobre os robôs. Será necessário alterar o nome deste arquivo para cartas.txt.
     
