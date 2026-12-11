@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Desafío: Juega "cartas robóticas" con un amigo'
+    completion:
+      - external
