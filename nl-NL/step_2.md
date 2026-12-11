@@ -2,7 +2,7 @@
 
 Het is vaak handig om informatie uit een bestand te kunnen lezen. Je kunt dan de gegevens in het bestand wijzigen zonder de code te hoeven wijzigen.
 
-+ Open deze trinket: <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + Het startersproject bevat een bestand `cards.txt` dat gegevens over robots bevat.
     
