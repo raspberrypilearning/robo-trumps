@@ -2,7 +2,7 @@
 
 ಫೈಲ್‌ನಿಂದ ಮಾಹಿತಿಯನ್ನು ಓದಲು ಸಾಧ್ಯ. ನಿಮ್ಮ ಕೋಡ್ ಅನ್ನು ಬದಲಾಯಿಸದೆ ನೀವು ಫೈಲ್‌ನಲ್ಲಿರುವ ಡೇಟಾವನ್ನು ಬದಲಾಯಿಸಬಹುದು.
 
-+ ಈ trinket ತೆರೆಯಿರಿ:<a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + ನಿಮ್ಮ ಸ್ಟಾರ್ಟರ್ ಪ್ರಾಜೆಕ್ಟ್(starer project) `cards.txt` ಅನ್ನು ಒಳಗೊಂಡಿದೆ ಇದು ರೋಬೋಟ್‌ಗಳ ಬಗ್ಗೆ ಡೇಟಾವನ್ನು ಹೊಂದಿರುತ್ತದೆ.
     
