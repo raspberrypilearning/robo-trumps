@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'ಸವಾಲು: ಸ್ನೇಹಿತನೊಂದಿಗೆ ರೋಬೋಟ್ ಟ್ರಂಪ್‌ ಅದರೊಂದಿಗೆ ಆಟವಾಡಿ'
+    completion:
+      - external
