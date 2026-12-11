@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: '挑战：与朋友玩机器人王牌'
+    completion:
+      - external
