@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Πρόκληση: Παίξε Ρομπο-Κάρτες με έναν φίλο'
+    completion:
+      - external
