@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Aufgabe: Spiele Robo-Trumpf mit einem Freund/einer Freundin'
+    completion:
+      - external
