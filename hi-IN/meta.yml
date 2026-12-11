@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'चुनौती: अपने दोस्त के साथ रोबोट ट्रम्प्स खेलें'
+    completion:
+      - external
