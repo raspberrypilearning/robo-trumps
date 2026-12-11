@@ -2,7 +2,7 @@
 
 Il est souvent utile de pouvoir lire les informations à partir d’un fichier. Tu peux ensuite modifier les données du fichier sans avoir à changer ton code.
 
-+ Ouvre ce trinket: <a href="http://jumpto.cc/trumps-go" target="_blank">jumpto.cc/trumps-go</a>.
++ Open the <a href="https://editor.raspberrypi.org/en/projects/starter-robo-trumps" target="_blank">starter project</a>.
 
 + Ton projet de démarrage comprend un fichier `cards.txt` qui contient des données sur les robots.
     
