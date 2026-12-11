@@ -35,3 +35,5 @@ steps:
       - internal
   - 
     title: 'Wyzwanie: zagraj w Robo-Trumps z przyjacielem'
+    completion:
+      - external
